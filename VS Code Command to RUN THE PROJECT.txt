@@ -1,0 +1,85 @@
+
+Step 1: Check if Python Launcher Works
+
+In the same VS Code terminal, run:
+
+py --version
+
+If it shows a Python version like:
+
+Python 3.11.x
+
+then use py instead of python.
+
+Run:
+
+py -m venv venv
+
+Then activate:
+
+.\venv\Scripts\Activate.ps1
+
+Then install packages:
+
+pip install -r requirements.txt
+
+Then run app:
+
+streamlit run app.py
+Step 2: If py --version Also Does Not Work
+
+Then Python is not installed. Install Python from the official website:
+
+Search in Google:
+
+Download Python Windows
+
+Download Python 3.11 or 3.12.
+
+During installation, very important, tick this option:
+
+Add python.exe to PATH
+
+Then click:
+
+Install Now
+
+After installation, close VS Code completely and open it again.
+
+Then open your project folder again and run:
+
+python --version
+
+It should show something like:
+
+Python 3.12.x
+Step 3: Create Virtual Environment Again
+
+After Python works, run these commands one by one:
+
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+
+If activation is blocked, run:
+
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+Then again:
+
+.\venv\Scripts\Activate.ps1
+Step 4: Install Requirements and Run App
+pip install -r requirements.txt
+streamlit run app.py
+Easy Alternative Without Virtual Environment
+
+After installing Python, you can directly run:
+
+python -m pip install streamlit pandas numpy scikit-learn joblib matplotlib
+
+Then:
+streamlit run app.py
+python -m 
+
+For now, first run:
+
+py --version
